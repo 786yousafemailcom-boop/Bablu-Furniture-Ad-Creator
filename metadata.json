@@ -1,0 +1,5 @@
+{
+  "name": "Furniture Ad Creator",
+  "description": "An application to generate furniture advertisements by combining furniture images with a template image using AI.",
+  "requestFramePermissions": []
+}
